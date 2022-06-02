@@ -5,3 +5,13 @@
 <li><a href="https://github.com/GIFA-Token/Exchange/wiki/Buy,-Sell-And-GIFA-Token%C2%A0(GIFX)-In-Europe" target="_blank" rel="noopener">Buy, Sell GIFA Token (GIFX) In Europe</a></li>
 <li><a href="https://github.com/GIFA-Token/Exchange/wiki/GIFA-Exchange-Targets-US-Crypto-Market" target="_blank" rel="noopener">GIFA Exchange Targets US Crypto Market</a></li>
 </ul>
+
+<p>Users' Guide Manuals</p>
+<ol>
+<li><a href="https://www.scribd.com/document/576729735/Can-GIFA-Token-Be-Traded" target="_blank" rel="noopener">PDF </a></li>
+<li><a href="https://www.scribd.com/document/576731224/User-Guide-GIFA-Wallet-App" target="_blank" rel="noopener">PDF </a></li>
+<li><a href="https://www.scribd.com/document/576731722/GIFA-Token-User-Guide-2" target="_blank" rel="noopener">PDF</a></li>
+<li><a href="https://www.scribd.com/document/576731432/Gifa-Token-FAQs" target="_blank" rel="noopener"> PDF</a></li>
+<li><a href="https://www.scribd.com/document/576731903/Www-gifatoken-com" target="_blank" rel="noopener"> PDF</a></li>
+<li><a href="https://www.scribd.com/document/576734371/Crypto-Loan-GIFA-Exchange" target="_blank" rel="noopener"> PDF </a></li>
+</ol>
