@@ -1,3 +1,4 @@
+<p>GIFA Token Internal Links</p>
 <ul>
 <li><a href="https://github.com/GIFA-Token/Exchange/wiki/How-To-Use-GIFA-Exchange-To-Trade-Crypto%3F" target="_blank" rel="noopener">How To Use GIFA Exchange To Trade Crypto?</a></li>
 <li><a href="https://github.com/GIFA-Token/Exchange/wiki/How-To-Trade-With-GIFA-Token-Exchange%3F" target="_blank" rel="noopener">How To Trade With GIFA Token Exchange?</a></li>
@@ -14,4 +15,5 @@
 <li><a href="https://www.scribd.com/document/576731432/Gifa-Token-FAQs" target="_blank" rel="noopener"> PDF</a></li>
 <li><a href="https://www.scribd.com/document/576731903/Www-gifatoken-com" target="_blank" rel="noopener"> PDF</a></li>
 <li><a href="https://www.scribd.com/document/576734371/Crypto-Loan-GIFA-Exchange" target="_blank" rel="noopener"> PDF </a></li>
+<li><a href="https://issuu.com/gifatoken-crypto/docs/gifa_wallet_explained" target="_blank" rel="noopener"> PDF </a></li>
 </ol>
