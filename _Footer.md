@@ -18,5 +18,5 @@
 <li><a href="https://play.google.com/store/apps/details?id=com.gifa.wallet&amp;hl=en_IN" rel="nofollow">GIFA Wallet - Play Store</a></li>
 <li><a href="https://apps.apple.com/us/app/id1532879032" rel="follow">GIFA Wallet - App Store</a></li>
 <li><a href="https://apps.apple.com/us/app/gifa-exchange/id1534533396" target="_blank" rel="follow noopener">GIFA Exchange - App Store</a></li>
-<li><a href="https://apps.apple.com/us/app/id1532879032" rel="follow">GIFA Exchange - App Store</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.gifa.app&hl=en_IN" rel="follow">GIFA Exchange - Play Store</a></li>
 </ul>
